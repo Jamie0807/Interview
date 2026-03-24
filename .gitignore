@@ -1,0 +1,16 @@
+# macOS 系统文件
+__MACOSX/
+.DS_Store
+**/.DS_Store
+
+# 超过 GitHub 100MB 限制的文件
+前端/2025年前端最新场景题面试攻略.pdf
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.log
